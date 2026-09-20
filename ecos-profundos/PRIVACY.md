@@ -16,4 +16,4 @@ All game assets, code, music, and character designs are property of the author.
 
 ### Contact
 If you have any questions regarding privacy or copyright, please contact:  
-**Email:** victor@munval.es
+**Email:** victor@munvall.es
